@@ -1,31 +1,31 @@
 <!--
-  🔥 ALIFRIZKI32 — EMBER WORLD / LAVA PLANET THEME  v2 — lebih megah
+  🔥🐉 ALIFRIZKI32 — EMBER WORLD v3 — PLANET 3D + ULAR API 3D
   Repo: AlifRizki32/AlifRizki32  (the special profile repo, same name as username)
   Branch: main
 
-  Referensi user (6 Des 2026): planet lava raksasa, retakan magma oranye menyala,
-  rim-light biru-putih di atas, bulan oranye kecil di kanan, tebing alien gelap
-  di foreground, nebula biru di kiri, horizon emas di bawah.
-  ⚠️ Gambar referensi itu ada watermark "pngtree" — JANGAN dipakai langsung.
-  Banner di bawah ini dibuat ulang bersih tanpa watermark, terinspirasi komposisi itu:
-  assets/ember-planet-banner.jpg (2000x1120, tanpa teks, tanpa watermark)
-  + assets/starfield.svg v2 — versi animasi: retakan lava berdenyut, bulan menyala.
+  v3 (6 Des 2026): planet jadi 3D + ular jadi 3D pengembara antar galaksi berapi.
+  - Planet 3D: assets/ember-planet-3d.jpg — render 3D, volume bola, relief batuan
+    lava, puing beterbangan, bulan 3D. Ganti banner v2 (ember-planet-banner.jpg).
+  - Ular api 3D: assets/fire-snake-3d.jpg — naga-ular lava 3D antar galaksi,
+    + assets/fire-snake-3d.svg — versi animasi: ularnya benar-benar bergerak
+    menyusuri jalur antar bintang (SMIL animateMotion, GitHub tetap jalanin
+    animasi SVG sebagai <img> karena tidak pakai JS).
+  - Kontribusi 3D (data asli): .github/workflows/profile-3d.yml —
+    yoshi389111/github-profile-3d-contrib (MIT, 1811 stars), dengan custom
+    settings-ember.json (warna api). Output: profile-3d-contrib/profile-ember-animate.svg
+  - Ular 2D lama (Platane/snk, output branch) TETAP dipakai di bawah sebagai jejak.
 
-  Palet v2: Ember / Lava — oranye #F97316, emas #F59E0B, hitam #030712, biru nebula #2563EB
-  (v1 cyan/ungu sudah diganti semua ke ember)
+  ⚠️ Jujur soal batas GitHub: README tidak bisa menjalankan JS / WebGL / Three.js,
+  jadi "3D" di sini = render 3D sebagai gambar + grafik kontribusi isometrik 3D
+  + SVG animasi berdimensi. Bukan model 3D interaktif.
+  Git3D Universe TIDAK dipakai: repo SandeepKomal/Git3D-Universe dicek via API
+  6 Des 2026 dan tidak ada (404), walau banyak artikel yang mengutipnya.
 
-  Referensi lain: GitSkins Solar System / Repo Galaxy, Git3D Universe aurora,
-  DEV "Mine is a spaceship" — SVG animasi via CSS @keyframes (GitHub blokir JS).
-
-  ⚠️ Yang SENGAJA tidak dipakai karena mati saat dicek 6 Des 2026:
-  github-readme-stats.vercel.app → 503 DEPLOYMENT_PAUSED
-  github-readme-activity-graph.vercel.app → 402 Payment required
-  github-profile-trophy.vercel.app → 402 DEPLOYMENT_DISABLED
-  Jadi kartu stats/activity/trophy TIDAK di-embed supaya profil tidak menampilkan gambar rusak.
+  Palet: Ember — oranye #F97316, emas #F59E0B, hitam #030712
 -->
 
-<!-- ══════════ BANNER UTAMA: EMBER PLANET (gambar, tanpa watermark/teks) ══════════ -->
-![Alif Rizki — Ember World, a colossal lava planet with a glowing orange moon](./assets/ember-planet-banner.jpg)
+<!-- ══════════ BANNER UTAMA: PLANET LAVA 3D ══════════ -->
+![Alif Rizki — Ember World, a colossal 3D lava planet with a glowing orange moon](./assets/ember-planet-3d.jpg)
 
 <!-- ══════════ BANNER ANIMASI (alternatif, SVG lokal — retakan lava berdenyut) ══════════ -->
 <!-- Hapus komentar di bawah ini kalau mau pakai versi animasi sebagai ganti/alternatif banner:
@@ -109,11 +109,27 @@
 
 ---
 
-## 🐍 Contribution Snake — Ular yang Menyeberangi Galaksi
+## 🐉🔥 Ular Pengembara Antar Galaksi — 3D & Berapi-api
 
-<!-- Dibuat otomatis oleh .github/workflows/snake.yml (platane/snk).
-     Setelah workflow jalan pertama kali, gambar ini akan muncul.
-     Sebelum itu, bagian ini akan kosong — itu normal. -->
+<!-- Ular api 3D: gambar render + SVG animasi yang benar-benar bergerak -->
+![Fiery 3D intergalactic traveler snake, molten lava scales, flying between galaxies](./assets/fire-snake-3d.jpg)
+
+![Animated fiery 3D snake travelling across the stars](./assets/fire-snake-3d.svg)
+
+<p align="center">
+  <i>Dia tidak diam di satu planet — dia mengembara antar galaksi, dan setiap commit adalah satu percikan api di jejaknya. 🐉</i>
+</p>
+
+### 🧊 Kontribusiku dalam 3D
+
+<!-- Dibuat otomatis oleh .github/workflows/profile-3d.yml (yoshi389111/github-profile-3d-contrib,
+     custom settings-ember.json). Setelah workflow jalan pertama kali, gambar ini muncul. -->
+![My contributions in 3D, Ember colours](./profile-3d-contrib/profile-ember-animate.svg)
+
+### 🐍 Jejak Sang Ular — Contribution Snake
+
+<!-- Dibuat otomatis oleh .github/workflows/snake.yml (platane/snk, output branch).
+     Sudah jalan dan terverifikasi 6 Des 2026. -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlifRizki32/AlifRizki32/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlifRizki32/AlifRizki32/output/github-contribution-grid-snake.svg" />
@@ -127,5 +143,5 @@
   <br/>
   <sub>🔥 <i>"We are all in the gutter, but some of us are looking at the stars." — Oscar Wilde</i></sub>
   <br/>
-  <sub>Built with ☕, curiosity, and a little molten lava · Profile theme: Ember World / Lava Planet v2</sub>
+  <sub>Built with ☕, curiosity, and a little molten lava · Profile theme: Ember World v3 — 3D Planet + 3D Fire Snake</sub>
 </p>
