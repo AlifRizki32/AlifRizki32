@@ -1,0 +1,37 @@
+# GitHub Profile 3D Contrib — yoshi389111/github-profile-3d-contrib (MIT, 1811 stars)
+# Turns the contribution calendar into an isometric 3D image, in Ember colours
+# via the custom SETTING_JSON below. Runs daily + on demand.
+# Generated files (after first run):
+#   profile-3d-contrib/profile-ember-animate.svg  <- the one README embeds
+#   profile-3d-contrib/profile-green-animate.svg, profile-season-animate.svg, etc.
+# Workflow permissions are already Read and write on this repo (fixed 6 Dec 2026),
+# and `permissions: contents: write` below is the belt-and-braces copy.
+name: GitHub-Profile-3D-Contrib
+
+on:
+  schedule:
+    - cron: "0 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    name: generate-github-profile-3d-contrib
+    steps:
+      - uses: actions/checkout@v5
+      - uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: settings-ember.json
+      - name: Commit & Push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -A .
+          if git commit -m "generated 3d contrib"; then
+            git push
+          fi
