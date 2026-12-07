@@ -1,147 +1,106 @@
-<!--
-  🔥🐉 ALIFRIZKI32 — EMBER WORLD v3 — PLANET 3D + ULAR API 3D
-  Repo: AlifRizki32/AlifRizki32  (the special profile repo, same name as username)
-  Branch: main
+<p align="center">
+  <img src="./assets/ember-planet-live.gif" alt="Alif Rizki Dhaulagiri - Living 3D Ember Planet" width="100%" />
+</p>
 
-  v3 (6 Des 2026): planet jadi 3D + ular jadi 3D pengembara antar galaksi berapi.
-  - Planet 3D: assets/ember-planet-3d.jpg — render 3D, volume bola, relief batuan
-    lava, puing beterbangan, bulan 3D. Ganti banner v2 (ember-planet-banner.jpg).
-  - Ular api 3D: assets/fire-snake-3d.jpg — naga-ular lava 3D antar galaksi,
-    + assets/fire-snake-3d.svg — versi animasi: ularnya benar-benar bergerak
-    menyusuri jalur antar bintang (SMIL animateMotion, GitHub tetap jalanin
-    animasi SVG sebagai <img> karena tidak pakai JS).
-  - Kontribusi 3D (data asli): .github/workflows/profile-3d.yml —
-    yoshi389111/github-profile-3d-contrib (MIT, 1811 stars), dengan custom
-    settings-ember.json (warna api). Output: profile-3d-contrib/profile-ember-animate.svg
-  - Ular 2D lama (Platane/snk, output branch) TETAP dipakai di bawah sebagai jejak.
-
-  ⚠️ Jujur soal batas GitHub: README tidak bisa menjalankan JS / WebGL / Three.js,
-  jadi "3D" di sini = render 3D sebagai gambar + grafik kontribusi isometrik 3D
-  + SVG animasi berdimensi. Bukan model 3D interaktif.
-  Git3D Universe TIDAK dipakai: repo SandeepKomal/Git3D-Universe dicek via API
-  6 Des 2026 dan tidak ada (404), walau banyak artikel yang mengutipnya.
-
-  Palet: Ember — oranye #F97316, emas #F59E0B, hitam #030712
--->
-
-<!-- ══════════ BANNER UTAMA: PLANET LAVA 3D ══════════ -->
-![Alif Rizki — Ember World, a colossal 3D lava planet with a glowing orange moon](./assets/ember-planet-3d.jpg)
-
-<!-- ══════════ BANNER ANIMASI (alternatif, SVG lokal — retakan lava berdenyut) ══════════ -->
-<!-- Hapus komentar di bawah ini kalau mau pakai versi animasi sebagai ganti/alternatif banner:
-![Alif Rizki — Exploring code beyond the stars](./assets/starfield.svg)
--->
-
-<!-- ══════════ TYPING — ember, dicek 200 OK ══════════ -->
 <p align="center">
   <a href="https://github.com/AlifRizki32">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&pause=1000&color=F97316&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I%27m+Alif+%F0%9F%94%A5;Welcome+to+Ember+World+%F0%9F%AA%90;I+build+in+TypeScript%2C+Rust+%26+Python;I%27m+learning+ML+%2F+DL%2C+one+orbit+at+a+time" alt="Typing animation" />
+    <img src="https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=F97316&center=true&vCenter=true&width=760&lines=Alif+Rizki+Dhaulagiri+%E2%80%94+Software+%26+Hardware+Engineering;Systems+%E2%80%A2+Rust+%E2%80%A2+Python+%E2%80%A2+TypeScript+%E2%80%A2+Embedded+IoT;Audio+DSP+%26+Symbolic+Music+%E2%80%A2+Machine+Learning;BNSP+Certified+Program+Analyst+%E2%80%A2+Bogor%2C+Indonesia" alt="Typing animation" />
   </a>
 </p>
 
-<!-- ══════════ BADGES — ember ══════════ -->
 <p align="center">
-  <img src="https://img.shields.io/github/followers/AlifRizki32?label=Followers&style=for-the-badge&color=f97316&logo=github" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/AlifRizki32/Dungeon-Learning-ML-DL?label=Stars&style=for-the-badge&color=f59e0b&logo=github" alt="Stars" />
-  <img src="https://komarev.com/ghpvc/?username=AlifRizki32&label=Profile+views&color=f97316&style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/badge/Focus-ML%20%2F%20DL-f97316?style=for-the-badge&logo=tensorflow" alt="Focus ML/DL" />
-</p>
-
----
-
-## 🔥 Ember World — Mission Log
-
-> Hi, I'm **Alif** — a developer exploring code like an astronaut landing on a lava planet:
-> the ground is on fire, the sky is huge, and every step forward is a new orbit to reach.
-
-- 🔭 **Currently exploring:** Machine Learning / Deep Learning — `Dungeon-Learning-ML-DL`
-- 🪐 **Currently building:** `fretcraft` (Rust), `chordacraft-pro` (Python), guitar & music tools
-- 🌱 **Learning in orbit:** Rust · Python · TypeScript · ML/DL fundamentals
-- 💫 **Mission:** learn in public, ship small projects often, and keep the streak alive
-- 🌍 **Base station:** GitHub — 9 public repos and counting
-
----
-
-## 🌌 Tech Constellation
-
-<!-- skillicons.dev — dicek 200 OK -->
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=typescript,rust,python,js,nodejs,html,css,git,github,vscode&theme=dark&perline=10" alt="Tech stack: TypeScript, Rust, Python, JavaScript, Node.js, HTML, CSS, Git, GitHub, VS Code" />
+  <a href="https://www.linkedin.com/in/alif-rizki-dhaulagiri-670b10334/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://workbl.me">
+    <img src="https://img.shields.io/badge/Website-workbl.me-F97316?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" />
+  </a>
+  <img src="https://img.shields.io/badge/Certified-BNSP%20Program%20Analyst-F59E0B?style=for-the-badge" alt="BNSP Certified Program Analyst" />
+  <img src="https://img.shields.io/badge/HKI-IoT%20Hardware%20Copyright-EA580C?style=for-the-badge" alt="HKI IoT Hardware Copyright" />
+  <img src="https://komarev.com/ghpvc/?username=AlifRizki32&label=PROFILE+VIEWS&color=f97316&style=for-the-badge" alt="Profile views" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="./assets/divider-ember.svg" alt="Ember Divider" width="100%" />
 </p>
 
----
+## ◈ Mission Log
 
-## 🪐 Project Galaxy — Repo sebagai Planet
+> Software & Hardware Engineering Intern at **BRMP Kementerian Pertanian** (Bogor, Indonesia) — building systems across **Rust**, **Python**, **TypeScript**, **Audio DSP**, and **Embedded IoT**.
 
-| 🪐 Planet / Repo | 🧭 Orbit / Stack | 🌟 Deskripsi |
+- **▸ Core Systems & Audio:** Single Rust DSP & HMM engine powering guitar fretboard intelligence (`fretcraft`) and symbolic multi-instrument co-creation (`chordacraft-pro` with WASM, PyO3 & ONNX Runtime Web).
+- **▸ Embedded & Realtime IoT:** ESP32 realtime guitar chord detection dashboard (`smart-guitar-dashboard`) built with Next.js, Firebase, and Framer Motion, alongside HKI-registered IoT hardware work.
+- **▸ Applied ML & Mobile:** Gamified 16-bit dungeon crawler for Machine Learning & Deep Learning fundamentals across Web (`Dungeon-Learning-ML-DL-v2`) and Rust Android Native (`Dungeon-Learning-ML-DL-v3AndroidNative`).
+- **▸ Standards:** BNSP Certified Program Analyst · shipping practical, high-performance tools across hardware and software layers.
+
+<p align="center">
+  <img src="./assets/divider-ember.svg" alt="Ember Divider" width="100%" />
+</p>
+
+## ◈ Tech Constellation
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=rust,python,ts,nextjs,react,nodejs,tailwind,firebase,wasm,androidstudio,git,github,vscode&theme=dark&perline=13" alt="Tech Stack" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Rust-0D1117?style=flat-square&logo=rust&logoColor=F97316" alt="Rust" />
+  <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=F59E0B" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/WebAssembly-0D1117?style=flat-square&logo=webassembly&logoColor=F97316" alt="WebAssembly" />
+  <img src="https://img.shields.io/badge/ONNX_Runtime-0D1117?style=flat-square&logo=onnx&logoColor=F59E0B" alt="ONNX Runtime" />
+  <img src="https://img.shields.io/badge/Firebase-0D1117?style=flat-square&logo=firebase&logoColor=F59E0B" alt="Firebase" />
+  <img src="https://img.shields.io/badge/ESP32_IoT-0D1117?style=flat-square&logo=espressif&logoColor=F97316" alt="ESP32 IoT" />
+</p>
+
+<p align="center">
+  <img src="./assets/divider-ember.svg" alt="Ember Divider" width="100%" />
+</p>
+
+## ◈ Project Matrix
+
+| Project | Domain & Stack | Summary |
 |---|---|---|
-| [**Dungeon-Learning-ML-DL**](https://github.com/AlifRizki32/Dungeon-Learning-ML-DL) | TypeScript | Self project — belajar ML/DL, dungeon pertamaku di dunia AI |
-| [**Dungeon-Learning-ML-DL-v2**](https://github.com/AlifRizki32/Dungeon-Learning-ML-DL-v2) | TypeScript | Iterasi kedua dari dungeon ML/DL |
-| [**Dungeon-Learning-ML-DL-v3AndroidNative**](https://github.com/AlifRizki32/Dungeon-Learning-ML-DL-v3AndroidNative) | Rust | Dungeon ML/DL dibawa ke Android Native |
-| [**fretcraft**](https://github.com/AlifRizki32/fretcraft) | Rust | Proyek Rust terbaru — fretboard / guitar craft |
-| [**chordacraft-pro**](https://github.com/AlifRizki32/chordacraft-pro) | Python | Chord tools, dibuat dengan Python |
-| [**smart-guitar-dashboard**](https://github.com/AlifRizki32/smart-guitar-dashboard) | TypeScript | Dashboard gitar pintar |
-| [**Waroeng-Rimbun**](https://github.com/AlifRizki32/Waroeng-Rimbun) | CSS | Landing page Waroeng Rimbun |
-| [**AlifRizki32.github.io**](https://github.com/AlifRizki32/AlifRizki32.github.io) | — | Personal site — [alifrizki32.github.io](https://alifrizki32.github.io) |
-| [**TESTtrain**](https://github.com/AlifRizki32/TESTtrain) | — | Eksperimen / training ground |
+| [**fretcraft**](https://github.com/AlifRizki32/fretcraft) | Rust · Python · WASM · DSP | Unified Rust audio DSP & HMM Viterbi core (`resample`, `cqt`, `stream`, `tuning`, `voicing`) for guitar pitch & chord analysis. |
+| [**chordacraft-pro**](https://github.com/AlifRizki32/chordacraft-pro) | Rust · Python · ONNX · Web | Symbolic music co-creation studio combining Piano AI Harmonia and Drum Groove with Rust (`WASM` / `PyO3`) + ONNX Runtime Web. |
+| [**smart-guitar-dashboard**](https://github.com/AlifRizki32/smart-guitar-dashboard) | Next.js · Firebase · ESP32 | Realtime ESP32 guitar chord detector dashboard ([Live Demo](https://smart-guitar-dashboard.vercel.app)). |
+| [**Dungeon-Learning-ML-DL-v3AndroidNative**](https://github.com/AlifRizki32/Dungeon-Learning-ML-DL-v3AndroidNative) | Rust · Android Native (API 29-36) | Native Rust Android port of the 16-bit RPG dungeon crawler for Machine Learning & Deep Learning mastery. |
+| [**Dungeon-Learning-ML-DL-v2**](https://github.com/AlifRizki32/Dungeon-Learning-ML-DL-v2) | TypeScript · Vite · Web | Interactive 16-bit RPG dungeon crawler covering 6 floors and 28 ML & DL topics. |
+| [**Waroeng-Rimbun**](https://github.com/AlifRizki32/Waroeng-Rimbun) | HTML · CSS · JavaScript | Clean responsive culinary brand landing page ([Live Site](https://waroeng-rimbun.vercel.app)). |
+| [**AlifRizki32.github.io**](https://github.com/AlifRizki32/AlifRizki32.github.io) | Personal Web · Portfolio | Personal engineering portfolio hosted at [workbl.me](https://workbl.me). |
+| [**Dungeon-Learning-ML-DL**](https://github.com/AlifRizki32/Dungeon-Learning-ML-DL) | TypeScript | Original ML & DL interactive dungeon learning prototype. |
 
-> 💡 Paling aktif terakhir: `fretcraft` (5 Des 2026), `TESTtrain` (3 Des 2026), `AlifRizki32.github.io` (30 Nov 2026)
-
----
-
-## 📡 Mission Telemetry — Streak
-
-<!-- streak-stats.herokuapp.com — dicek 200 OK. Backup: streak-stats.demolab.com -->
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AlifRizki32&theme=tokyonight&hide_border=true&background=0D1117&ring=F97316&fire=F59E0B&currStreakLabel=F97316" alt="GitHub streak stats" />
+  <img src="./assets/divider-ember.svg" alt="Ember Divider" width="100%" />
+</p>
+
+## ◈ Telemetry & Streak
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AlifRizki32&theme=tokyonight&hide_border=true&background=0D1117&ring=F97316&fire=F59E0B&currStreakLabel=F97316&sideNums=F59E0B&currStreakNum=FFFFFF&sideLabels=94A3B8&dates=64748B" alt="GitHub Streak Stats" />
 </p>
 
 <p align="center">
-  <i>Setiap commit adalah satu putaran orbit. Streak adalah bahan bakar misi ini. 🚀</i>
+  <img src="./assets/divider-ember.svg" alt="Ember Divider" width="100%" />
 </p>
 
----
-
-## 🐉🔥 Ular Pengembara Antar Galaksi — 3D & Berapi-api
-
-<!-- Ular api 3D: gambar render + SVG animasi yang benar-benar bergerak -->
-![Fiery 3D intergalactic traveler snake, molten lava scales, flying between galaxies](./assets/fire-snake-3d.jpg)
-
-![Animated fiery 3D snake travelling across the stars](./assets/fire-snake-3d.svg)
+## ◈ Ember Drake // Continuous Motion
 
 <p align="center">
-  <i>Dia tidak diam di satu planet — dia mengembara antar galaksi, dan setiap commit adalah satu percikan api di jejaknya. 🐉</i>
+  <img src="./assets/ember-dragon-walk.gif" alt="Ember Drake - Animated Walking Volcanic Dragon" width="100%" />
 </p>
 
-### 🧊 Kontribusiku dalam 3D
-
-<!-- Dibuat otomatis oleh .github/workflows/profile-3d.yml (yoshi389111/github-profile-3d-contrib,
-     custom settings-ember.json). Setelah workflow jalan pertama kali, gambar ini muncul. -->
-![My contributions in 3D, Ember colours](./profile-3d-contrib/profile-ember-animate.svg)
-
-### 🐍 Jejak Sang Ular — Contribution Snake
-
-<!-- Dibuat otomatis oleh .github/workflows/snake.yml (platane/snk, output branch).
-     Sudah jalan dan terverifikasi 6 Des 2026. -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlifRizki32/AlifRizki32/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlifRizki32/AlifRizki32/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/AlifRizki32/AlifRizki32/output/github-contribution-grid-snake-dark.svg" />
-</picture>
-
----
+## ◈ 3D Contribution Terrain
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AlifRizki32&label=Visitors+from+Earth&color=f97316&style=flat-square" alt="Visitors" />
-  <br/>
-  <sub>🔥 <i>"We are all in the gutter, but some of us are looking at the stars." — Oscar Wilde</i></sub>
-  <br/>
-  <sub>Built with ☕, curiosity, and a little molten lava · Profile theme: Ember World v3 — 3D Planet + 3D Fire Snake</sub>
+  <img src="./profile-3d-contrib/profile-ember-animate.svg" alt="3D Isometric Contribution Graph - Ember Palette" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/divider-ember.svg" alt="Ember Divider" width="100%" />
+</p>
+
+<p align="center">
+  <sub>ALIF RIZKI DHAULAGIRI // SOFTWARE & HARDWARE ENGINEERING // BOGOR, INDONESIA // EMBER WORLD SYSTEM</sub>
 </p>

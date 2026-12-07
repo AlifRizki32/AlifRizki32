@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="14" viewBox="0 0 1200 14" role="img" aria-label="Geometric ember divider">
+  <defs>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#7C2D12" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#F97316" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#7C2D12" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FBBF24" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="40" y1="7" x2="1160" y2="7" stroke="url(#lineGrad)" stroke-width="1"/>
+  <rect x="0" y="6" width="180" height="2" fill="url(#pulseGrad)">
+    <animate attributeName="x" values="-180;1200" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
+  <polygon points="600,2 606,7 600,12 594,7" fill="#F97316" stroke="#FBBF24" stroke-width="0.8">
+    <animate attributeName="opacity" values="0.75;1;0.75" dur="2.4s" repeatCount="indefinite"/>
+  </polygon>
+  <circle cx="578" cy="7" r="1.4" fill="#FB923C" opacity="0.75"/>
+  <circle cx="622" cy="7" r="1.4" fill="#FB923C" opacity="0.75"/>
+</svg>
